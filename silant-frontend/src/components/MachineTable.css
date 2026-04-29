@@ -1,0 +1,68 @@
+.table-container {
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.machine-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.machine-table th {
+  background-color: #163e6c;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.machine-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.machine-table tr:hover {
+  background-color: #f5f5f5;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+.table th {
+  background-color: #163e6c;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 500;
+  min-width: 200px;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  min-width: 200px;
+}
+
+.table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.clickable {
+  color: #163e6c;
+  cursor: pointer;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.clickable:hover {
+  opacity: 0.7;
+}

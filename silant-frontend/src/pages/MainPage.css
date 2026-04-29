@@ -1,0 +1,21 @@
+.user-info {
+  font-size: 15px;
+  color: var(--color-text-primary, #163e6c);
+  margin-bottom: 12px;
+}
+
+.page-title {
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.user-role {
+  font-weight: 500;
+  color: #163e6c;
+  opacity: 0.7;
+}

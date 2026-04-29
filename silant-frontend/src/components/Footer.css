@@ -1,0 +1,38 @@
+.footer {
+  background: #163e6c;
+  color: white;
+  margin-top: 40px;
+  width: 100%;
+  border-top: 2px solid #d20a11;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-contacts {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-contacts a {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.footer-contacts a:hover {
+  opacity: 0.7;
+}
+
+.footer__social {
+  display: flex;
+  width: 24px;
+  height: 24px;
+}
